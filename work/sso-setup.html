@@ -27,11 +27,11 @@
 <article>
 <div class="band teal"><div class="wrap">
   <h1>Making an “optional” setting hard to miss</h1>
-  <p>People setting up single sign-on (SSO) kept skipping a step they needed. I redesigned it so they could tell whether it applied to them.</p>
+  <p>People setting up single sign-on (SSO) kept skipping a step they needed. I redesigned the existing screen so they could tell whether the step applied to them.</p>
   <dl class="facts">
     <div><dt>Product</dt><dd>Minimus, container security</dd></div>
     <div><dt>My role</dt><dd>Content designer</dd></div>
-    <div><dt>Status</dt><dd>Shipped</dd></div>
+    <div><dt>Users</dt><dd>IT and security admins</dd></div>
   </dl>
 </div></div>
 <div class="wrap">
@@ -44,24 +44,24 @@
     <p class="label">Before</p>
     <p>Group mapping looks like one more field you can skip.</p>
   </figcaption>
-  <a href="../images/sso-before.png"><img src="../images/sso-before.png" width="1958" height="890" alt="SSO form with Group Mapping as the last field, labeled Optional, with smaller text saying it is required for role-based access."></a>
+  <a href="../images/sso-before.png"><img src="../images/sso-before.png" width="1716" height="907" alt="SSO form with Group Mapping as the last field, labeled Optional, with smaller text saying it is required for role-based access."></a>
 </figure>
 </section>
 <section>
   <h2>What I changed</h2>
-  <ul>
+  <figure class="one">
+  <figcaption>
+    <p class="label after">After</p>
+    <p>A separate step, a clear condition and a choice of provider.</p>
+  </figcaption>
+  <a href="../images/sso-first-redesign.png"><img src="../images/sso-first-redesign.png" width="1716" height="1258" alt="Redesigned form where Group Mapping is step 4 with a toggle, a choice of identity provider, and fields for Azure."></a>
+</figure>
+  <ul style="margin-top:32px">
     <li><b>Gave it its own step.</b> Group mapping moved out of the list of fields and became step 4.</li>
     <li><b>Added a toggle.</b> People now make a choice instead of passing over an empty field.</li>
     <li><b>Said when it applies.</b> The step is still optional, but the text now tells people when they need it: “Turn this on if you plan to configure user groups”.</li>
     <li><b>Asked for the identity provider first.</b> People then see only the fields their provider needs.</li>
   </ul>
-  <figure class="one">
-  <figcaption>
-    <p class="label after">First redesign</p>
-    <p>A separate step, a clear condition and a choice of provider.</p>
-  </figcaption>
-  <a href="../images/sso-first-redesign.png"><img src="../images/sso-first-redesign.png" width="1716" height="1258" alt="Redesigned form where Group Mapping is step 4 with a toggle, a choice of identity provider, and fields for Azure."></a>
-</figure>
 </section>
 <section>
   <h2>Then the requirements changed</h2>
@@ -72,20 +72,22 @@
   <figcaption>
     <p><b>Azure (Standard)</b> asks for a client ID and secret.</p>
   </figcaption>
-  <a href="../images/sso-azure-standard.png"><img src="../images/sso-azure-standard.png" width="1716" height="756" alt="Azure (Standard) selected, showing Application (Client) ID and Client Secret fields."></a>
+  <a href="../images/sso-azure-standard.png"><img src="../images/sso-azure-standard.png" width="1176" height="750" alt="Azure (Standard) selected, showing Application (Client) ID and Client Secret fields."></a>
 </figure>
   <figure>
   <figcaption>
     <p><b>Azure (Group ID)</b> asks for one field.</p>
   </figcaption>
-  <a href="../images/sso-azure-group-id.png"><img src="../images/sso-azure-group-id.png" width="1716" height="756" alt="Azure (Group ID) selected, showing a single Group Mapping field."></a>
+  <a href="../images/sso-azure-group-id.png"><img src="../images/sso-azure-group-id.png" width="1176" height="750" alt="Azure (Group ID) selected, showing a single Group Mapping field."></a>
 </figure>
   </div>
 </section>
 <section>
   <h2>The result</h2>
-  <p>The changes shipped, and users had more success with the setup. There weren’t enough users for hard data, so this is based on direct feedback from two people.</p>
-  <p>With more users, I would measure:</p>
+  <p>The changes shipped, and internal feedback showed more success with the setup.</p>
+</section>
+<section>
+  <h2>How I’d measure success</h2>
   <ul>
     <li>How many teams that use role-based access set up group mapping on their first try</li>
     <li>How many support questions come in about missing groups or roles</li>
