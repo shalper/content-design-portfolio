@@ -27,11 +27,11 @@
 <article>
 <div class="band teal"><div class="wrap">
   <h1>Turning a dead end into clear next steps</h1>
-  <p>When a build failed, users got technical details and a support address. I restructured the message around two questions: what went wrong, and what do I do now?</p>
+  <p>The designer’s prototype gave users technical details and a support address. I restructured the message around two questions: what went wrong, and what do I do now?</p>
   <dl class="facts">
     <div><dt>Product</dt><dd>Minimus, container security</dd></div>
-    <div><dt>My role</dt><dd>Content design, as Product Writing Manager</dd></div>
-    <div><dt>Users</dt><dd>Teams building their own container images</dd></div>
+    <div><dt>My role</dt><dd>Content designer</dd></div>
+    <div><dt>Users</dt><dd>DevOps and platform engineers</dd></div>
   </dl>
 </div></div>
 <div class="wrap">
@@ -49,17 +49,23 @@
   <h2>What I changed</h2>
   <div class="pair">
   <figure>
+  <figcaption>
+    <p class="label">Before</p>
+    <p>Three areas of red, and contacting support is the only way forward.</p>
+  </figcaption>
   <a href="../images/error-before.png"><img src="../images/error-before.png" width="1416" height="1840" alt="Original message titled Image creation failed, with a progress tracker, two red Dependency Resolution Error panels and support options."></a>
-  <figcaption><b>Before:</b> three areas of red, and contacting support is the only way forward.</figcaption>
 </figure>
   <figure>
-  <a href="../images/error-after.png"><img src="../images/error-after.png" width="1480" height="1268" alt="Redesigned message titled Image build failed, with the sections What went wrong and What to do next."></a>
-  <figcaption><b>After:</b> one issue in view, and a fix users can try themselves.</figcaption>
+  <figcaption>
+    <p class="label after">After</p>
+    <p>One issue in view, and a workaround users can try themselves.</p>
+  </figcaption>
+  <a href="../images/error-after.png"><img src="../images/error-after.png" width="1480" height="1268" alt="Final message titled Image build failed, with the sections What went wrong and What to do next."></a>
 </figure>
   </div>
   <ul style="margin-top:32px">
     <li><b>Organized it around the user’s questions.</b> “What went wrong” and “What to do next” give people a sense of control.</li>
-    <li><b>Offered a fix first.</b> Users can try to unblock the build themselves before they contact support.</li>
+    <li><b>Offered a workaround first.</b> Users can try to unblock the build themselves before they contact support.</li>
     <li><b>Collapsed the details.</b> The full list of issues is there for anyone who wants it.</li>
     <li><b>Used plainer words.</b> “Dependency resolution error” became “package compatibility issue”.</li>
     <li><b>Put the common action first.</b> “Contact us” now comes before “Email us”.</li>
@@ -71,30 +77,37 @@
   <p>Sometimes, some image lines build and others don’t. The team discussed calling this a “partial build”. I felt “partial” was ambiguous and open to interpretation, so we settled on “Some lines created”. It’s direct, has no jargon, and anybody can understand it.</p>
   <div class="pair">
   <figure>
+  <figcaption>
+    <p class="label">Before</p>
+    <p>Two competing statuses on one small card. Inconsistent capitalization.</p>
+  </figcaption>
   <a href="../images/status-before.png"><img src="../images/status-before.png" width="732" height="404" alt="Image card showing two statuses: 7 Lines Created and 6 Lines Failed."></a>
-  <figcaption><b>Before:</b> two competing statuses on one small card.</figcaption>
 </figure>
   <figure>
+  <figcaption>
+    <p class="label after">After</p>
+    <p>One plain status that links to the details. Sentence case throughout.</p>
+  </figcaption>
   <a href="../images/status-after.png"><img src="../images/status-after.png" width="732" height="404" alt="Image card showing one status, Some lines created, with a View details tooltip."></a>
-  <figcaption><b>After:</b> one plain status that links to the details.</figcaption>
 </figure>
   </div>
   <p style="margin-top:32px">The numbers and technical details appear only when someone asks for them, using the same “What went wrong” and “What to do next” sections.</p>
-  <figure class="one">
-  <a href="../images/partial-build-details.png"><img src="../images/partial-build-details.png" width="1480" height="1564" alt="Image build status message showing 2 image lines built and 6 failed, with What went wrong and What to do next sections."></a>
-  <figcaption><b>Details on demand:</b> the same structure, reused. Screens show sample data.</figcaption>
+  <figure class="one medium">
+  <figcaption>
+    <p><b>Details on demand:</b> the same structure, reused. Screens show sample data.</p>
+  </figcaption>
+  <a href="../images/partial-build-details.png"><img src="../images/partial-build-details.png" width="1480" height="1668" alt="Image build status message showing 7 image lines created and 6 failed, with What went wrong and What to do next sections."></a>
 </figure>
 </section>
 <section>
   <h2>The result</h2>
-  <p>Internal testing showed an improvement over the prototype. We didn’t have data from customers.</p>
-  <p>With customer data, I would measure:</p>
+  <p>The final design shipped. To judge how well the content worked over time, I would look at:</p>
   <ul>
     <li>How many users fix a failed build without contacting support</li>
     <li>How long it takes to get from a failed build to a successful one</li>
     <li>How many support tickets come from failed builds</li>
   </ul>
-  <h3>What the redesign gives users</h3>
+  <h3>What the final design gives users</h3>
   <ul>
     <li>Every failure message includes something they can do next.</li>
     <li>Details appear when people want them, not before.</li>

@@ -30,7 +30,7 @@
   <p>People setting up single sign-on (SSO) kept skipping a step they needed. I redesigned it so they could tell whether it applied to them.</p>
   <dl class="facts">
     <div><dt>Product</dt><dd>Minimus, container security</dd></div>
-    <div><dt>My role</dt><dd>Content design, as Product Writing Manager</dd></div>
+    <div><dt>My role</dt><dd>Content designer</dd></div>
     <div><dt>Status</dt><dd>Shipped</dd></div>
   </dl>
 </div></div>
@@ -40,8 +40,11 @@
   <p>Group mapping connects a company’s user groups to roles in Minimus. Customers and internal teams, including support, regularly missed it.</p>
   <p>The screen contradicted itself. The label said “Optional”, while the smaller text below said “Required if you plan to use groups”. People saw the first word and moved on.</p>
   <figure class="one">
+  <figcaption>
+    <p class="label">Before</p>
+    <p>Group mapping looks like one more field you can skip.</p>
+  </figcaption>
   <a href="../images/sso-before.png"><img src="../images/sso-before.png" width="1958" height="890" alt="SSO form with Group Mapping as the last field, labeled Optional, with smaller text saying it is required for role-based access."></a>
-  <figcaption><b>Before:</b> group mapping looks like one more field you can skip.</figcaption>
 </figure>
 </section>
 <section>
@@ -53,8 +56,11 @@
     <li><b>Asked for the identity provider first.</b> People then see only the fields their provider needs.</li>
   </ul>
   <figure class="one">
+  <figcaption>
+    <p class="label after">First redesign</p>
+    <p>A separate step, a clear condition and a choice of provider.</p>
+  </figcaption>
   <a href="../images/sso-first-redesign.png"><img src="../images/sso-first-redesign.png" width="1716" height="1258" alt="Redesigned form where Group Mapping is step 4 with a toggle, a choice of identity provider, and fields for Azure."></a>
-  <figcaption><b>First redesign:</b> a separate step, a clear condition and a choice of provider.</figcaption>
 </figure>
 </section>
 <section>
@@ -63,12 +69,16 @@
   <p>I split it into two named options. Each one shows only its own fields.</p>
   <div class="pair">
   <figure>
+  <figcaption>
+    <p><b>Azure (Standard)</b> asks for a client ID and secret.</p>
+  </figcaption>
   <a href="../images/sso-azure-standard.png"><img src="../images/sso-azure-standard.png" width="1716" height="756" alt="Azure (Standard) selected, showing Application (Client) ID and Client Secret fields."></a>
-  <figcaption><b>Azure (Standard)</b> asks for a client ID and secret.</figcaption>
 </figure>
   <figure>
+  <figcaption>
+    <p><b>Azure (Group ID)</b> asks for one field.</p>
+  </figcaption>
   <a href="../images/sso-azure-group-id.png"><img src="../images/sso-azure-group-id.png" width="1716" height="756" alt="Azure (Group ID) selected, showing a single Group Mapping field."></a>
-  <figcaption><b>Azure (Group ID)</b> asks for one field.</figcaption>
 </figure>
   </div>
 </section>
