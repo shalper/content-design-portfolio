@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Single sign-on setup | Sara Halper</title>
+  <meta name="description" content="Case study: making an optional setting hard to miss in single sign-on setup.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+  <div class="wrap">
+    <a class="name" href="../index.html">Sara Halper</a>
+    <nav aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<article>
+<div class="band teal"><div class="wrap">
+  <h1>Making an “optional” setting hard to miss</h1>
+  <p>People setting up single sign-on (SSO) kept skipping a step they needed. I redesigned it so they could tell whether it applied to them.</p>
+  <dl class="facts">
+    <div><dt>Product</dt><dd>Minimus, container security</dd></div>
+    <div><dt>My role</dt><dd>Content design, as Product Writing Manager</dd></div>
+    <div><dt>Status</dt><dd>Shipped</dd></div>
+  </dl>
+</div></div>
+<div class="wrap">
+<section>
+  <h2>The problem</h2>
+  <p>Group mapping connects a company’s user groups to roles in Minimus. Customers and internal teams, including support, regularly missed it.</p>
+  <p>The screen contradicted itself. The label said “Optional”, while the smaller text below said “Required if you plan to use groups”. People saw the first word and moved on.</p>
+  <figure class="one">
+  <a href="../images/sso-before.png"><img src="../images/sso-before.png" width="1958" height="890" alt="SSO form with Group Mapping as the last field, labeled Optional, with smaller text saying it is required for role-based access."></a>
+  <figcaption><b>Before:</b> group mapping looks like one more field you can skip.</figcaption>
+</figure>
+</section>
+<section>
+  <h2>What I changed</h2>
+  <ul>
+    <li><b>Gave it its own step.</b> Group mapping moved out of the list of fields and became step 4.</li>
+    <li><b>Added a toggle.</b> People now make a choice instead of passing over an empty field.</li>
+    <li><b>Said when it applies.</b> The step is still optional, but the text now tells people when they need it: “Turn this on if you plan to configure user groups”.</li>
+    <li><b>Asked for the identity provider first.</b> People then see only the fields their provider needs.</li>
+  </ul>
+  <figure class="one">
+  <a href="../images/sso-first-redesign.png"><img src="../images/sso-first-redesign.png" width="1716" height="1258" alt="Redesigned form where Group Mapping is step 4 with a toggle, a choice of identity provider, and fields for Azure."></a>
+  <figcaption><b>First redesign:</b> a separate step, a clear condition and a choice of provider.</figcaption>
+</figure>
+</section>
+<section>
+  <h2>Then the requirements changed</h2>
+  <p>The developer came back with two different ways to configure groups in Azure. My design had only one Azure option, so there was nowhere to choose between them.</p>
+  <p>I split it into two named options. Each one shows only its own fields.</p>
+  <div class="pair">
+  <figure>
+  <a href="../images/sso-azure-standard.png"><img src="../images/sso-azure-standard.png" width="1716" height="756" alt="Azure (Standard) selected, showing Application (Client) ID and Client Secret fields."></a>
+  <figcaption><b>Azure (Standard)</b> asks for a client ID and secret.</figcaption>
+</figure>
+  <figure>
+  <a href="../images/sso-azure-group-id.png"><img src="../images/sso-azure-group-id.png" width="1716" height="756" alt="Azure (Group ID) selected, showing a single Group Mapping field."></a>
+  <figcaption><b>Azure (Group ID)</b> asks for one field.</figcaption>
+</figure>
+  </div>
+</section>
+<section>
+  <h2>The result</h2>
+  <p>The changes shipped, and users had more success with the setup. There weren’t enough users for hard data, so this is based on direct feedback from two people.</p>
+  <p>With more users, I would measure:</p>
+  <ul>
+    <li>How many teams that use role-based access set up group mapping on their first try</li>
+    <li>How many support questions come in about missing groups or roles</li>
+  </ul>
+</section>
+<section class="next">
+  <a href="../index.html#work">Back to all work</a>
+  <a href="error-messages.html">Next: Build error messages</a>
+</section>
+</div>
+</article>
+</main>
+<footer><div class="wrap">Sara Halper, Senior Content Designer</div></footer>
+</body>
+</html>
