@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Self-hosting setup | Sara Halper</title>
+  <meta name="description" content="Case study: guiding engineers through a self-hosting setup, with or without an internet connection.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+  <div class="wrap">
+    <a class="name" href="../index.html">Sara Halper</a>
+    <nav aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<article>
+<div class="band teal"><div class="wrap">
+  <h1>Guiding people through a setup they can’t afford to get wrong</h1>
+  <p>Some customers need Minimus images in their own registry, sometimes with no internet connection. I helped turn a long technical form into a clear, guided setup.</p>
+  <dl class="facts">
+    <div><dt>Product</dt><dd>Minimus, container security</dd></div>
+    <div><dt>My role</dt><dd>Content designer</dd></div>
+    <div><dt>Users</dt><dd>DevOps and platform engineers</dd></div>
+  </dl>
+</div></div>
+<div class="wrap">
+<section>
+  <h2>The problem</h2>
+  <p>Online and offline (“air-gapped”) registries need different steps. In the early wireframe, that choice was easy to miss: two small options at the top of a long form.</p>
+</section>
+<section>
+  <h2>One clear choice first</h2>
+  <figure class="one">
+  <figcaption>
+    <p class="label">Early wireframe</p>
+    <p>The choice looks like one more form field.</p>
+  </figcaption>
+  <a href="../images/self-hosting-wireframe.png"><img src="../images/self-hosting-wireframe.png" width="2010" height="1465" alt="Wireframe of a form that starts with two small radio buttons, Registry with internet connectivity and Air gapped registry, above several fields."></a>
+</figure>
+  <figure class="one">
+  <figcaption>
+    <p class="label after">Final design</p>
+    <p>One question, with both options side by side.</p>
+  </figcaption>
+  <a href="../images/self-hosting-final.png"><img src="../images/self-hosting-final.png" width="1698" height="2260" alt="Self-hosting screen that asks Is your registry online or air-gapped, with two large options side by side above step 1, Destination details."></a>
+</figure>
+  <ul style="margin-top:32px">
+    <li><b>Made the choice stand out.</b> The answer changes the rest of the form, so I pushed to put the two options side by side, above everything else.</li>
+    <li><b>Asked a question.</b> “Select your destination type” became “Is your registry online or air-gapped?”</li>
+  </ul>
+</section>
+<section>
+  <h2>Reassurance before the password</h2>
+  <p>Part of my job is to ask what people are worried about at each step. Here, we were asking for their credentials.</p>
+  <figure class="one">
+  <figcaption>
+    <p class="label">Early wireframe</p>
+    <p>A technical note in the middle of the form.</p>
+  </figcaption>
+  <a href="../images/self-hosting-note-wireframe.png"><img src="../images/self-hosting-note-wireframe.png" width="1100" height="240" alt="Wireframe note, cut off at the end: the credentials will not be stored by Minimus at any way and will only be used to gene."></a>
+</figure>
+  <figure class="one">
+  <figcaption>
+    <p class="label after">Final design</p>
+    <p>A clear promise at the top, before any fields.</p>
+  </figcaption>
+  <a href="../images/self-hosting-note-final.png"><img src="../images/self-hosting-note-final.png" width="1558" height="200" alt="Highlighted message: For your security, Minimus never stores your credentials or inputs. Everything is cleared as soon as you refresh or close the page."></a>
+</figure>
+</section>
+<section>
+  <h2>A warning before work is lost</h2>
+  <p>Because nothing is stored, leaving the page clears everything. When someone tries to leave, this message tells them to save their commands first.</p>
+  <figure class="one medium">
+  <a href="../images/self-hosting-leave-page.png"><img src="../images/self-hosting-leave-page.png" width="1169" height="484" alt="Leave page message: Credentials and other inputs are not stored by Minimus and will be lost once you leave this page. Make sure to save the commands before leaving. Buttons: Cancel and Leave."></a>
+</figure>
+</section>
+<section>
+  <h2>The result</h2>
+  <p>The final design shipped, with one clear starting point and reassurance where people need it.</p>
+</section>
+<section>
+  <h2>How I’d measure success</h2>
+  <ul>
+    <li>How many people finish the setup on their first try</li>
+    <li>Where people leave before they finish</li>
+    <li>How many support questions come in about self-hosting</li>
+  </ul>
+</section>
+<section class="next">
+  <a href="../index.html#work">Back to all work</a>
+  <a href="error-messages.html">Next: Build error messages</a>
+</section>
+</div>
+</article>
+</main>
+<footer><div class="wrap">Sara Halper, Senior Content Designer</div></footer>
+</body>
+</html>
