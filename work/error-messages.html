@@ -40,7 +40,7 @@
   <p>Minimus lets teams customize container images, the packaged software their applications run on. Each image has several versions, called image lines, and any of them can fail to build.</p>
   <p>When that happens, users need to know which lines failed, why, and what to do about it. The prototype made that hard:</p>
   <ul>
-    <li>It emphasized the errors, so it felt like a blocked road.</li>
+    <li>It emphasized the errors, so it felt like a dead end.</li>
     <li>The messages were full of jargon.</li>
     <li>It showed too much detail at first sight.</li>
   </ul>
@@ -74,7 +74,7 @@
 </section>
 <section>
   <h2>When only some of it fails</h2>
-  <p>Sometimes, some image lines build and others don’t. The team discussed calling this a “partial build”. I felt “partial” was ambiguous and open to interpretation, so we settled on “Some lines created”. It’s direct, has no jargon, and anybody can understand it.</p>
+  <p>Sometimes, some image lines build and others don’t. The team discussed calling this a “partial build”. I felt “partial” was ambiguous and open to interpretation, so we settled on “Some lines created”. It’s direct and has no jargon.</p>
   <div class="pair">
   <figure>
   <figcaption>
@@ -91,27 +91,28 @@
   <a href="../images/status-after.png"><img src="../images/status-after.png" width="732" height="404" alt="Image card showing one status, Some lines created, with a View details tooltip."></a>
 </figure>
   </div>
-  <p style="margin-top:32px">The numbers and technical details appear only when someone asks for them, using the same “What went wrong” and “What to do next” sections.</p>
   <figure class="one medium">
   <figcaption>
-    <p><b>Details on demand:</b> the same structure, reused. Screens show sample data.</p>
+    <p><b>Progressive disclosure:</b> the details are one click away and follow the same modal structure.</p>
   </figcaption>
-  <a href="../images/partial-build-details.png"><img src="../images/partial-build-details.png" width="1480" height="1668" alt="Image build status message showing 7 image lines created and 6 failed, with What went wrong and What to do next sections."></a>
+  <a href="../images/partial-build-details.png"><img src="../images/partial-build-details.png" width="1480" height="1668" alt="Image build details message showing 7 image lines created and 6 failed, with What went wrong and What to do next sections."></a>
 </figure>
 </section>
 <section>
   <h2>The result</h2>
-  <p>The final design shipped. To judge how well the content worked over time, I would look at:</p>
+  <p>The final design shipped, with three main improvements:</p>
+  <ul>
+    <li>Every failure message includes something users can do next.</li>
+    <li>Details appear when people want them, not before.</li>
+    <li>The same components and wording work for full and partial failures.</li>
+  </ul>
+</section>
+<section>
+  <h2>How I’d measure success</h2>
   <ul>
     <li>How many users fix a failed build without contacting support</li>
     <li>How long it takes to get from a failed build to a successful one</li>
     <li>How many support tickets come from failed builds</li>
-  </ul>
-  <h3>What the final design gives users</h3>
-  <ul>
-    <li>Every failure message includes something they can do next.</li>
-    <li>Details appear when people want them, not before.</li>
-    <li>The same components and wording work for full and partial failures.</li>
   </ul>
 </section>
 <section class="next">
