@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Security fix status | Sara Halper</title>
+  <meta name="description" content="Case study: adding a status that shows when a security fix is ready to use.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+  <div class="wrap">
+    <a class="name" href="../index.html">Sara Halper</a>
+    <nav aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<article>
+<div class="band teal"><div class="wrap">
+  <h1>Adding the status users were missing</h1>
+  <p>A security fix could be ready before customers were able to use it. I pushed for a status that said so.</p>
+  <dl class="facts">
+    <div><dt>Product</dt><dd>Minimus, container security</dd></div>
+    <div><dt>My role</dt><dd>Content designer</dd></div>
+    <div><dt>Users</dt><dd>DevOps and security teams</dd></div>
+  </dl>
+</div></div>
+<div class="wrap">
+<section>
+  <h2>The problem</h2>
+  <p>Minimus built fresh packages around the clock, but built images only once a day. A security advisory could say “Fixed” before the fixed image was available.</p>
+</section>
+<section>
+  <h2>What I changed</h2>
+  <p>I suggested a new status: “Pending image build”. It tells users that the package is fixed, but the image isn’t ready yet. This wasn’t in the original design, so I made the case to the product manager, who added it to the first version (MVP).</p>
+  <figure class="one medium">
+  <figcaption>
+    <p class="label">Image not ready yet</p>
+  </figcaption>
+  <a href="../images/pending-image-build.png"><img src="../images/pending-image-build.png" width="1204" height="256" style="border:0;border-radius:0" alt="Advisory card with the status Fixed. Fixed package version: 17.7.5-r0. Fixed image version: Pending image build."></a>
+</figure>
+  <figure class="one medium">
+  <figcaption>
+    <p class="label after">Image ready</p>
+  </figcaption>
+  <a href="../images/fixed-image-ready.png"><img src="../images/fixed-image-ready.png" width="1204" height="368" style="border:0;border-radius:0" alt="The same card with the status Fixed. Fixed package version: 17.7.5-r0. Fixed image version now lists the available versions of nginx, busybox and fluentd."></a>
+</figure>
+</section>
+<section>
+  <h2>The result</h2>
+  <p>The status shipped in the first version.</p>
+</section>
+<section>
+  <h2>How I’d measure success</h2>
+  <ul>
+    <li>How many support questions ask where a fixed image is</li>
+    <li>How many people look for a fixed image before it’s ready</li>
+  </ul>
+</section>
+<section class="next">
+  <a href="../index.html#work">Back to all work</a>
+  <a href="error-messages.html">Next: Build error messages</a>
+</section>
+</div>
+</article>
+</main>
+<footer><div class="wrap">Sara Halper, Senior Content Designer</div></footer>
+</body>
+</html>
